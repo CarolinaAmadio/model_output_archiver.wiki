@@ -48,6 +48,7 @@ The main types of supported output are:
 ---
 
 ## 📝 Important Notes
+- **Before manually removing files**, it is recommended to check the number of files in the directory.  
 
 
 
